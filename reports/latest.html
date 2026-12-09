@@ -27,7 +27,7 @@
 <body>
   <header>
     <h1>Crypto Market Monitor</h1>
-    <div class="muted">Generated 2026-12-09T14:00:28Z · centralized market/news view · paper/research mode</div>
+    <div class="muted">Generated 2026-12-09T15:00:28Z · centralized market/news view · paper/research mode</div>
   </header>
   <main>
     
@@ -35,20 +35,20 @@
           <div class="label">Market bias</div>
           <div class="big">risk-on / bullish</div>
           <pre>Market bias: risk-on / bullish
-BTCUSDT: mixed, 24h 2.90%, RSI 75.6, above_sma20, range_24h, rsi_hot
-ETHUSDT: mixed, 24h 2.83%, RSI 78.8, above_sma20, range_24h, rsi_hot
-SOLUSDT: bullish, 24h 3.13%, RSI 73.9, above_sma20, strong_24h_up, rsi_hot
-XRPUSDT: mixed, 24h 1.13%, RSI 56.6, above_sma20, range_24h, rsi_neutral
-DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
+BTCUSDT: bullish, 24h 4.44%, RSI 89.7, above_sma20, strong_24h_up, rsi_hot
+ETHUSDT: bullish, 24h 5.84%, RSI 95.0, above_sma20, strong_24h_up, rsi_hot
+SOLUSDT: bullish, 24h 4.12%, RSI 78.9, above_sma20, strong_24h_up, rsi_hot
+XRPUSDT: bullish, 24h 3.95%, RSI 81.3, above_sma20, strong_24h_up, rsi_hot
+DOGEUSDT: bullish, 24h 4.45%, RSI 82.9, above_sma20, strong_24h_up, rsi_hot</pre>
         </div>
         
     
         <div class="card">
           <div class="label">Paper account · paper trading only</div>
           <div style="display:flex;gap:32px;margin-top:10px;flex-wrap:wrap;">
-            <div><div class="label">Cash</div><div class="big">895.02 USDT</div></div>
-            <div><div class="label">Positions (cost basis)</div><div class="big">47.11 USDT</div></div>
-            <div><div class="label">Last updated</div><div class="big" style="font-size:16px">2026-12-09T14:00:00Z</div></div>
+            <div><div class="label">Cash</div><div class="big">847.83 USDT</div></div>
+            <div><div class="label">Positions (cost basis)</div><div class="big">94.25 USDT</div></div>
+            <div><div class="label">Last updated</div><div class="big" style="font-size:16px">2026-12-09T15:00:00Z</div></div>
           </div>
         </div>
         
@@ -58,8 +58,8 @@ DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
       <div class="status-grid">
         <div><div class="label">Mode</div><div class="big">Paper only</div></div>
         <div><div class="label">Kill switch</div><div class="big ok">OFF</div></div>
-        <div><div class="label">Signals</div><div class="big">B 1674 / S 47930 / H 46101</div></div>
-        <div><div class="label">Orders</div><div class="big">810 filled · 419 rejected · 38316 skipped</div></div>
+        <div><div class="label">Signals</div><div class="big">B 1677 / S 47931 / H 46117</div></div>
+        <div><div class="label">Orders</div><div class="big">811 filled · 421 rejected · 38317 skipped</div></div>
         <div><div class="label">Realized paper P&amp;L</div><div class="big danger">-38.68 USDT</div></div>
       </div>
       <p class="muted">Live execution remains disabled until backtesting, risk gates, kill switch, approval records, exchange key checks, and your explicit live approval are all in place.</p>
@@ -70,6 +70,13 @@ DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
       <table>
         <thead><tr><th>Symbol</th><th>Quantity</th><th>Entry price</th><th>Cost basis (USDT)</th></tr></thead>
         <tbody>
+        <tr>
+          <td>DOGEUSDT</td>
+          <td>953.48</td>
+          <td>0.05</td>
+          <td>47.14</td>
+        </tr>
+        
         <tr>
           <td>XRPUSDT</td>
           <td>59.18</td>
@@ -85,6 +92,186 @@ DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
         <thead><tr><th>Time (UTC)</th><th>Symbol</th><th>Action</th><th>Confidence</th><th>Price</th><th>Reason</th></tr></thead>
         <tbody>
         <tr>
+          <td>2026-12-09T15:00:00Z</td>
+          <td>XRPUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>0.81</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T15:00:00Z</td>
+          <td>SOLUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>61.87</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T15:00:00Z</td>
+          <td>ETHUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>1,474.75</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T15:00:00Z</td>
+          <td>DOGEUSDT</td>
+          <td><strong>BUY</strong></td>
+          <td>0.65</td>
+          <td>0.05</td>
+          <td class="muted">price above EMA50 with EMA9 above EMA21; RSI acceptable; volume/MACD confirm</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T15:00:00Z</td>
+          <td>BTCUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>49,470.71</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:45:00Z</td>
+          <td>XRPUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>0.81</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:45:00Z</td>
+          <td>SOLUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>61.87</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:45:00Z</td>
+          <td>ETHUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>1,474.75</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:45:00Z</td>
+          <td>DOGEUSDT</td>
+          <td><strong>BUY</strong></td>
+          <td>0.65</td>
+          <td>0.05</td>
+          <td class="muted">price above EMA50 with EMA9 above EMA21; RSI acceptable; volume/MACD confirm</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:45:00Z</td>
+          <td>BTCUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>49,470.71</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:30:00Z</td>
+          <td>XRPUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>0.81</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:30:00Z</td>
+          <td>SOLUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>61.87</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:30:00Z</td>
+          <td>ETHUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>1,474.75</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:30:00Z</td>
+          <td>DOGEUSDT</td>
+          <td><strong>BUY</strong></td>
+          <td>0.65</td>
+          <td>0.05</td>
+          <td class="muted">price above EMA50 with EMA9 above EMA21; RSI acceptable; volume/MACD confirm</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:30:00Z</td>
+          <td>BTCUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>49,470.71</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:15:00Z</td>
+          <td>XRPUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>0.81</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:15:00Z</td>
+          <td>SOLUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>61.96</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:15:00Z</td>
+          <td>ETHUSDT</td>
+          <td><strong>SELL</strong></td>
+          <td>0.55</td>
+          <td>1,473.25</td>
+          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:15:00Z</td>
+          <td>DOGEUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>0.05</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:15:00Z</td>
+          <td>BTCUSDT</td>
+          <td><strong>HOLD</strong></td>
+          <td>0.25</td>
+          <td>49,545.62</td>
+          <td class="muted">no conservative setup confirmed</td>
+        </tr>
+        
+        <tr>
           <td>2026-12-09T14:00:00Z</td>
           <td>XRPUSDT</td>
           <td><strong>HOLD</strong></td>
@@ -127,186 +314,6 @@ DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
           <td>0.55</td>
           <td>49,552.26</td>
           <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:45:00Z</td>
-          <td>XRPUSDT</td>
-          <td><strong>HOLD</strong></td>
-          <td>0.25</td>
-          <td>0.81</td>
-          <td class="muted">no conservative setup confirmed</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:45:00Z</td>
-          <td>SOLUSDT</td>
-          <td><strong>SELL</strong></td>
-          <td>0.55</td>
-          <td>62.04</td>
-          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:45:00Z</td>
-          <td>ETHUSDT</td>
-          <td><strong>SELL</strong></td>
-          <td>0.55</td>
-          <td>1,472.01</td>
-          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:45:00Z</td>
-          <td>DOGEUSDT</td>
-          <td><strong>HOLD</strong></td>
-          <td>0.25</td>
-          <td>0.05</td>
-          <td class="muted">no conservative setup confirmed</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:45:00Z</td>
-          <td>BTCUSDT</td>
-          <td><strong>SELL</strong></td>
-          <td>0.55</td>
-          <td>49,552.26</td>
-          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:30:00Z</td>
-          <td>XRPUSDT</td>
-          <td><strong>HOLD</strong></td>
-          <td>0.25</td>
-          <td>0.81</td>
-          <td class="muted">no conservative setup confirmed</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:30:00Z</td>
-          <td>SOLUSDT</td>
-          <td><strong>SELL</strong></td>
-          <td>0.55</td>
-          <td>62.04</td>
-          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:30:00Z</td>
-          <td>ETHUSDT</td>
-          <td><strong>SELL</strong></td>
-          <td>0.55</td>
-          <td>1,472.01</td>
-          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:30:00Z</td>
-          <td>DOGEUSDT</td>
-          <td><strong>HOLD</strong></td>
-          <td>0.25</td>
-          <td>0.05</td>
-          <td class="muted">no conservative setup confirmed</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:30:00Z</td>
-          <td>BTCUSDT</td>
-          <td><strong>SELL</strong></td>
-          <td>0.55</td>
-          <td>49,552.26</td>
-          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:15:00Z</td>
-          <td>XRPUSDT</td>
-          <td><strong>HOLD</strong></td>
-          <td>0.25</td>
-          <td>0.81</td>
-          <td class="muted">no conservative setup confirmed</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:15:00Z</td>
-          <td>SOLUSDT</td>
-          <td><strong>SELL</strong></td>
-          <td>0.55</td>
-          <td>61.79</td>
-          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:15:00Z</td>
-          <td>ETHUSDT</td>
-          <td><strong>SELL</strong></td>
-          <td>0.55</td>
-          <td>1,472.37</td>
-          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:15:00Z</td>
-          <td>DOGEUSDT</td>
-          <td><strong>SELL</strong></td>
-          <td>0.55</td>
-          <td>0.05</td>
-          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:15:00Z</td>
-          <td>BTCUSDT</td>
-          <td><strong>SELL</strong></td>
-          <td>0.55</td>
-          <td>49,617.94</td>
-          <td class="muted">bearish trend or overheated RSI; exit/reduce exposure signal</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:00:00Z</td>
-          <td>XRPUSDT</td>
-          <td><strong>HOLD</strong></td>
-          <td>0.25</td>
-          <td>0.80</td>
-          <td class="muted">no conservative setup confirmed</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:00:00Z</td>
-          <td>SOLUSDT</td>
-          <td><strong>HOLD</strong></td>
-          <td>0.25</td>
-          <td>61.06</td>
-          <td class="muted">no conservative setup confirmed</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:00:00Z</td>
-          <td>ETHUSDT</td>
-          <td><strong>HOLD</strong></td>
-          <td>0.25</td>
-          <td>1,448.37</td>
-          <td class="muted">no conservative setup confirmed</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:00:00Z</td>
-          <td>DOGEUSDT</td>
-          <td><strong>HOLD</strong></td>
-          <td>0.25</td>
-          <td>0.05</td>
-          <td class="muted">no conservative setup confirmed</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T13:00:00Z</td>
-          <td>BTCUSDT</td>
-          <td><strong>HOLD</strong></td>
-          <td>0.25</td>
-          <td>48,772.88</td>
-          <td class="muted">no conservative setup confirmed</td>
         </tr>
         </tbody>
       </table>
@@ -316,6 +323,46 @@ DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
       <table>
         <thead><tr><th>Time (UTC)</th><th>Symbol</th><th>Side</th><th>Status</th><th>Notional (USDT)</th><th>P&amp;L (USDT)</th><th>Reason</th></tr></thead>
         <tbody>
+        <tr>
+          <td>2026-12-09T15:00:00Z</td>
+          <td>DOGEUSDT</td>
+          <td>BUY</td>
+          <td>REJECTED</td>
+          <td>0.00</td>
+          <td>+0.00</td>
+          <td class="muted">paper position size limit reached</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:45:00Z</td>
+          <td>DOGEUSDT</td>
+          <td>BUY</td>
+          <td>REJECTED</td>
+          <td>0.00</td>
+          <td>+0.00</td>
+          <td class="muted">paper position size limit reached</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:30:00Z</td>
+          <td>DOGEUSDT</td>
+          <td>BUY</td>
+          <td>FILLED</td>
+          <td>47.14</td>
+          <td>+0.00</td>
+          <td class="muted">paper buy executed</td>
+        </tr>
+        
+        <tr>
+          <td>2026-12-09T14:15:00Z</td>
+          <td>ETHUSDT</td>
+          <td>SELL</td>
+          <td>SKIPPED</td>
+          <td>0.00</td>
+          <td>+0.00</td>
+          <td class="muted">no open paper position</td>
+        </tr>
+        
         <tr>
           <td>2026-12-09T14:00:00Z</td>
           <td>SOLUSDT</td>
@@ -525,46 +572,6 @@ DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
           <td>+0.00</td>
           <td class="muted">no open paper position</td>
         </tr>
-        
-        <tr>
-          <td>2026-12-09T07:00:00Z</td>
-          <td>XRPUSDT</td>
-          <td>SELL</td>
-          <td>SKIPPED</td>
-          <td>0.00</td>
-          <td>+0.00</td>
-          <td class="muted">no open paper position</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T07:00:00Z</td>
-          <td>ETHUSDT</td>
-          <td>SELL</td>
-          <td>SKIPPED</td>
-          <td>0.00</td>
-          <td>+0.00</td>
-          <td class="muted">no open paper position</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T07:00:00Z</td>
-          <td>DOGEUSDT</td>
-          <td>SELL</td>
-          <td>SKIPPED</td>
-          <td>0.00</td>
-          <td>+0.00</td>
-          <td class="muted">no open paper position</td>
-        </tr>
-        
-        <tr>
-          <td>2026-12-09T06:45:00Z</td>
-          <td>XRPUSDT</td>
-          <td>SELL</td>
-          <td>SKIPPED</td>
-          <td>0.00</td>
-          <td>+0.00</td>
-          <td class="muted">no open paper position</td>
-        </tr>
         </tbody>
       </table>
     </section>
@@ -575,57 +582,57 @@ DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
         <tbody>
         <tr>
           <td>BTCUSDT</td>
-          <td>mixed</td>
-          <td>49,545.62</td>
-          <td>-0.13%</td>
-          <td>2.90%</td>
-          <td>48,904.70</td>
-          <td>75.63</td>
-          <td>above_sma20, range_24h, rsi_hot</td>
+          <td>bullish</td>
+          <td>50,588.65</td>
+          <td>0.02%</td>
+          <td>4.44%</td>
+          <td>49,299.28</td>
+          <td>89.69</td>
+          <td>above_sma20, strong_24h_up, rsi_hot</td>
         </tr>
         
         <tr>
           <td>DOGEUSDT</td>
-          <td>mixed</td>
+          <td>bullish</td>
           <td>0.05</td>
-          <td>-0.08%</td>
-          <td>1.50%</td>
+          <td>0.32%</td>
+          <td>4.45%</td>
           <td>0.05</td>
-          <td>64.15</td>
-          <td>above_sma20, range_24h, rsi_neutral</td>
+          <td>82.92</td>
+          <td>above_sma20, strong_24h_up, rsi_hot</td>
         </tr>
         
         <tr>
           <td>ETHUSDT</td>
-          <td>mixed</td>
-          <td>1,473.25</td>
-          <td>-0.11%</td>
-          <td>2.83%</td>
-          <td>1,454.08</td>
-          <td>78.82</td>
-          <td>above_sma20, range_24h, rsi_hot</td>
+          <td>bullish</td>
+          <td>1,526.32</td>
+          <td>0.24%</td>
+          <td>5.84%</td>
+          <td>1,468.56</td>
+          <td>95.02</td>
+          <td>above_sma20, strong_24h_up, rsi_hot</td>
         </tr>
         
         <tr>
           <td>SOLUSDT</td>
           <td>bullish</td>
-          <td>61.96</td>
-          <td>-0.21%</td>
-          <td>3.13%</td>
-          <td>61.09</td>
-          <td>73.90</td>
+          <td>62.98</td>
+          <td>0.08%</td>
+          <td>4.12%</td>
+          <td>61.58</td>
+          <td>78.88</td>
           <td>above_sma20, strong_24h_up, rsi_hot</td>
         </tr>
         
         <tr>
           <td>XRPUSDT</td>
-          <td>mixed</td>
+          <td>bullish</td>
+          <td>0.83</td>
+          <td>0.19%</td>
+          <td>3.95%</td>
           <td>0.81</td>
-          <td>-0.15%</td>
-          <td>1.13%</td>
-          <td>0.80</td>
-          <td>56.60</td>
-          <td>above_sma20, range_24h, rsi_neutral</td>
+          <td>81.32</td>
+          <td>above_sma20, strong_24h_up, rsi_hot</td>
         </tr>
         </tbody>
       </table>
@@ -635,6 +642,41 @@ DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
       <table>
         <thead><tr><th>Source</th><th>Title</th><th>Matches</th><th>Published</th></tr></thead>
         <tbody>
+        <tr>
+          <td>CoinDesk</td>
+          <td><a href="feed-error:CoinDesk:2026-12-09T15:00:27Z" target="_blank" rel="noopener noreferrer">FEED_ERROR: HTTP Error 429: Too Many Requests</a></td>
+          <td></td>
+          <td>2026-12-09T15:00:27Z</td>
+        </tr>
+        
+        <tr>
+          <td>Cointelegraph</td>
+          <td><a href="https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener noreferrer">Polymarket says funding commitments exceed target amid delay report</a></td>
+          <td></td>
+          <td>2026-12-09T14:41:15Z</td>
+        </tr>
+        
+        <tr>
+          <td>CoinDesk</td>
+          <td><a href="feed-error:CoinDesk:2026-12-09T14:21:18Z" target="_blank" rel="noopener noreferrer">FEED_ERROR: HTTP Error 429: Too Many Requests</a></td>
+          <td></td>
+          <td>2026-12-09T14:21:18Z</td>
+        </tr>
+        
+        <tr>
+          <td>Bitcoin Magazine</td>
+          <td><a href="https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000" target="_blank" rel="noopener noreferrer">Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below</a></td>
+          <td>BTCUSDT</td>
+          <td>2026-12-09T14:19:31Z</td>
+        </tr>
+        
+        <tr>
+          <td>Cointelegraph</td>
+          <td><a href="https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener noreferrer">Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines</a></td>
+          <td>BTCUSDT,ETHUSDT</td>
+          <td>2026-12-09T14:16:46Z</td>
+        </tr>
+        
         <tr>
           <td>CoinDesk</td>
           <td><a href="feed-error:CoinDesk:2026-12-09T14:00:27Z" target="_blank" rel="noopener noreferrer">FEED_ERROR: HTTP Error 429: Too Many Requests</a></td>
@@ -660,6 +702,13 @@ DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
           <td>Cointelegraph</td>
           <td><a href="https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener noreferrer">Bitcoin’s race to PQAI: Will it upgrade in time?</a></td>
           <td>BTCUSDT</td>
+          <td>2026-12-09T13:30:00Z</td>
+        </tr>
+        
+        <tr>
+          <td>Cointelegraph</td>
+          <td><a href="https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener noreferrer">Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi</a></td>
+          <td>ETHUSDT</td>
           <td>2026-12-09T13:30:00Z</td>
         </tr>
         
@@ -871,48 +920,6 @@ DOGEUSDT: mixed, 24h 1.50%, RSI 64.2, above_sma20, range_24h, rsi_neutral</pre>
           <td><a href="feed-error:CoinDesk:2026-12-09T05:00:27Z" target="_blank" rel="noopener noreferrer">FEED_ERROR: HTTP Error 429: Too Many Requests</a></td>
           <td></td>
           <td>2026-12-09T05:00:27Z</td>
-        </tr>
-        
-        <tr>
-          <td>CoinDesk</td>
-          <td><a href="feed-error:CoinDesk:2026-12-09T04:11:18Z" target="_blank" rel="noopener noreferrer">FEED_ERROR: HTTP Error 429: Too Many Requests</a></td>
-          <td></td>
-          <td>2026-12-09T04:11:18Z</td>
-        </tr>
-        
-        <tr>
-          <td>CoinDesk</td>
-          <td><a href="feed-error:CoinDesk:2026-12-09T04:00:27Z" target="_blank" rel="noopener noreferrer">FEED_ERROR: HTTP Error 429: Too Many Requests</a></td>
-          <td></td>
-          <td>2026-12-09T04:00:27Z</td>
-        </tr>
-        
-        <tr>
-          <td>Cointelegraph</td>
-          <td><a href="https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener noreferrer">Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts</a></td>
-          <td>SOLUSDT</td>
-          <td>2026-12-09T03:20:41Z</td>
-        </tr>
-        
-        <tr>
-          <td>CoinDesk</td>
-          <td><a href="feed-error:CoinDesk:2026-12-09T03:10:18Z" target="_blank" rel="noopener noreferrer">FEED_ERROR: HTTP Error 429: Too Many Requests</a></td>
-          <td></td>
-          <td>2026-12-09T03:10:18Z</td>
-        </tr>
-        
-        <tr>
-          <td>CoinDesk</td>
-          <td><a href="feed-error:CoinDesk:2026-12-09T03:00:27Z" target="_blank" rel="noopener noreferrer">FEED_ERROR: HTTP Error 429: Too Many Requests</a></td>
-          <td></td>
-          <td>2026-12-09T03:00:27Z</td>
-        </tr>
-        
-        <tr>
-          <td>CoinDesk</td>
-          <td><a href="feed-error:CoinDesk:2026-12-09T02:09:18Z" target="_blank" rel="noopener noreferrer">FEED_ERROR: HTTP Error 429: Too Many Requests</a></td>
-          <td></td>
-          <td>2026-12-09T02:09:18Z</td>
         </tr>
         </tbody>
       </table>
